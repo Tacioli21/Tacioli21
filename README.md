@@ -1,4 +1,4 @@
-# Olá, eu sou o [Seu Nome]! 👋
+# Olá, sou Enzo Tazioli! 👋
 
 ### 👨‍💻 Desenvolvedor de Software & Game Dev nas horas vagas
 
@@ -10,7 +10,7 @@ Sou um programador apaixonado por resolver problemas através do código, seja c
 
 - 💻 **Desenvolvimento de Software:** [Ex: Foco em Back-end / Front-end / Mobile]
 - 🎮 **Game Development:** Criando experiências e protótipos em **Unity** e **Godot**.
-- 🛠️ **Atualmente estudando:** [Sua tecnologia atual, ex: Rust ou Shaders para jogos]
+- 🛠️ **Atualmente estudando:** Programação C# e Java Back-end
 
 ---
 
