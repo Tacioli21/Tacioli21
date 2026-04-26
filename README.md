@@ -33,13 +33,13 @@ Sou um programador apaixonado por resolver problemas através do código, seja c
 
 Para mostrar as porcentagens automáticas das linguagens que você usa nos seus repositórios (o que reflete o uso de C# para Unity, GDScript para Godot, etc), usei este card dinâmico:
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=vision-friendly-dark&hide_border=true)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Tacioli21&layout=compact&theme=vision-friendly-dark&hide_border=true)
 
 ---
 
 ### 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=vision-friendly-dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tacioli21&show_icons=true&theme=vision-friendly-dark&hide_border=true)
 
 ---
 
