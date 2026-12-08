@@ -1,53 +1,64 @@
-# Olá, sou Enzo Tazioli! 👋
+# Enzo Rodrigues Tazioli
 
-### 👨‍💻 Desenvolvedor de Software & Game Dev nas horas vagas
+**Desenvolvedor de Software e Sistemas | Jogos Digitais | Cibersegurança (em formação)**
 
-Sou um programador apaixonado por resolver problemas através do código, seja construindo sistemas robustos ou criando mundos virtuais e mecânicas de jogos. Adoro o desafio de transformar uma ideia em algo funcional e interativo.
-
----
-
-### 🚀 O que eu faço?
-
-- 💻 **Desenvolvimento de Software:** [Ex: Foco em Back-end / Front-end / Mobile]
-- 🎮 **Game Development:** Criando experiências e protótipos em **Unity** e **Godot**.
-- 🛠️ **Atualmente estudando:** Programação C# e Java Back-end
+Desenvolvo software e jogos, com experiência em sistemas, aplicações e game development. Atualmente aprofundo meus estudos em cibersegurança, com foco em construir soluções mais seguras e confiáveis.
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## Sobre mim
 
-#### 💻 Linguagens & Web
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+- 💻 **Desenvolvimento de Sistemas:** aplicações em Java, Python, PHP e C#, além de aplicativos com Kodular.
+- 🎮 **Jogos Digitais:** criação de protótipos e jogos em Unity, Godot e Construct.
+- 🔐 **Em formação:** cibersegurança, com estudo de fundamentos de segurança da informação.
+- 📚 **Também estudando:** C# e Java para back-end.
+
+---
+
+## Experiência por área
+
+| Área | Tecnologias |
+| --- | --- |
+| **Desenvolvimento de Sistemas** | Java, Python, PHP, C#, Kodular |
+| **Jogos Digitais** | Unity, Godot, Construct |
+| **Segurança da Informação** | Em estudo |
+
+---
+
+## Tecnologias e ferramentas
+
+### Linguagens
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-#### 🎮 Engines & Game Dev
+### Jogos e criação
+
 ![Unity](https://img.shields.io/badge/Unity-101010?style=for-the-badge&logo=unity&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
+![Construct](https://img.shields.io/badge/Construct-1F2D3D?style=for-the-badge&logo=construct3&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 
----
+### Desenvolvimento de aplicativos
 
-### 📊 Minhas Estatísticas (Linguagens mais usadas)
-
-Para mostrar as porcentagens automáticas das linguagens que você usa nos seus repositórios (o que reflete o uso de C# para Unity, GDScript para Godot, etc), usei este card dinâmico:
-
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Tacioli21&layout=compact&theme=vision-friendly-dark&hide_border=true)
+![Kodular](https://img.shields.io/badge/Kodular-F57C00?style=for-the-badge)
 
 ---
 
-### 📈 GitHub Stats
+## Estatísticas do GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tacioli21&show_icons=true&theme=vision-friendly-dark&hide_border=true)
-
----
-
-### 📫 Vamos nos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_LINKEDIN)
-[![Seu Portfólio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://seusite.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](SEU_DISCORD_OU_ID)
+<p>
+  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=Tacioli21&show_icons=true&theme=vision-friendly-dark&hide_border=true" />
+  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tacioli21&layout=compact&theme=vision-friendly-dark&hide_border=true" />
+</p>
 
 ---
-*“A melhor forma de prever o futuro é inventando-o.”*
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Enzo_Rodrigues_Tazioli-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_LINKEDIN)
+[![Instagram](https://img.shields.io/badge/Instagram-@tacioli.21-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tacioli.21)
