@@ -1,0 +1,29 @@
+{
+  "_sobre": "Catálogo dos projetos exibidos no README. 'area': games | ciberseguranca | desenvolvimento. Repos privados aparecem sem link. Repos públicos novos entram sozinhos (a área vem das topics do GitHub).",
+  "projetos": [
+    { "repo": "Curse_of_Light_2026", "nome": "Curse of Light 2026", "area": "games", "tech": "Unity · C#", "privado": true,
+      "descricao": "Remake do Curse of the Light, refeito do zero" },
+    { "repo": "Pills_Pistols_26", "nome": "Pills & Pistols 2026", "area": "games", "tech": "Unity · C#", "privado": true,
+      "descricao": "Remake de um projeto de faculdade, agora em Unity" },
+    { "repo": "Incremental-Test", "nome": "Incremental Test", "area": "games", "tech": "Unity · C#", "privado": false,
+      "descricao": "Jogo incremental para testes de programação" },
+    { "repo": "Platformer_Test", "nome": "Platformer Test", "area": "games", "tech": "Godot", "privado": true,
+      "descricao": "Estudo de caso: jogo de plataforma 2D" },
+    { "repo": "Broken-Genesis", "nome": "Broken Genesis", "area": "games", "tech": "Unity · C#", "privado": true,
+      "descricao": "Jogo da faculdade (4º semestre), criado pela equipe Hard Diggers" },
+    { "repo": "DFS-Combos", "nome": "DFS Combos", "area": "games", "tech": "Unity · C#", "privado": false,
+      "descricao": "Sistema de cadeia de combos" },
+    { "repo": "GJ_A-Maldicao-de-Ninar", "nome": "A Maldição de Ninar", "area": "games", "tech": "Unity · C#", "privado": true,
+      "descricao": "Jogo feito na Game Jam da USCS" },
+    { "repo": "4Semestre", "nome": "4º Semestre", "area": "games", "tech": "Unity · C#", "privado": true,
+      "descricao": "Jogo no estilo Evolve + Hades" },
+    { "repo": "DFS_Combo", "nome": "DFS Combo", "area": "games", "tech": "Unity · C#", "privado": true,
+      "descricao": "Protótipo do sistema de combos" },
+    { "repo": "Evolve-Game", "nome": "Evolve Game", "area": "games", "tech": "—", "privado": true,
+      "descricao": "Jogo do 4º semestre (em planejamento)" },
+    { "repo": "University-Project-Pills-Pistols", "nome": "Pills & Pistols", "area": "games", "tech": "Godot · GDScript", "privado": false,
+      "descricao": "Jogo feito com amigos em 2024, no 2º semestre da faculdade" },
+    { "repo": "Curse-of-the-light", "nome": "Curse of the Light", "area": "games", "tech": "Unity · C#", "privado": true,
+      "descricao": "Jogo de jornada no estilo Journey (versão original)" }
+  ]
+}

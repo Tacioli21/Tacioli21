@@ -6,7 +6,8 @@ on:
   workflow_dispatch:        # permite rodar manualmente na aba Actions
   push:
     paths:
-      - ".github/scripts/update_readme.py"
+      - ".github/scripts/update_readme.js"
+      - "projetos.json"
 
 permissions:
   contents: write
@@ -17,12 +18,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
+          node-version: "20"
 
       - name: Gerar seções do README
-        run: python .github/scripts/update_readme.py
+        run: node .github/scripts/update_readme.js
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
