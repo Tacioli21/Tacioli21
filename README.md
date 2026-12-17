@@ -11,7 +11,7 @@ Transformo ideias em sistemas, aplicativos e jogos que funcionam, com atenção 
 [![GitHub](https://img.shields.io/github/followers/Tacioli21?style=for-the-badge&logo=github&label=Seguidores&color=24292F)](https://github.com/Tacioli21?tab=followers)
 
 <!--TOTAL:START-->
-**12** projetos · **12** jogos
+**13** projetos · **12** jogos
 <!--TOTAL:END-->
 
 <a href="#-jogos-digitais">🎮 Jogos</a> &nbsp;·&nbsp;
@@ -67,7 +67,9 @@ Jogos de faculdade, game jams, remakes e protótipos de mecânicas.
 Estudos, laboratórios e anotações de segurança da informação, sempre em ambientes próprios e autorizados.
 
 <!--CYBER:START-->
-> 🚧 Área em construção: os primeiros projetos estão a caminho. Acompanhe em [**Ciberseguranca**](https://github.com/Tacioli21/Ciberseguranca).
+| Projeto | Sobre | Tecnologia | Acesso |
+| --- | --- | :---: | :---: |
+| [**Lab Web Vulneravel**](https://github.com/Tacioli21/Lab-Web-Vulneravel) | 🥖 Site de padaria fictício, vulnerável de propósito, para estudar segurança web (OWASP Top 10… | `JavaScript` | 🌐 público |
 <!--CYBER:END-->
 
 ---
@@ -127,6 +129,7 @@ Aplicações, ferramentas e estudos de back-end.
 | --- | :---: | --- |
 | **C#** | 9 | `██████████████` |
 | **GDScript** | 1 | `██` |
+| **JavaScript** | 1 | `██` |
 <!--LANGS:END-->
 
 ---
